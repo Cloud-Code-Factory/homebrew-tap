@@ -1,6 +1,6 @@
 cask "code-factory" do
-  version "0.2.2"
-  sha256 "c117352361d5a5555c322d5149461069734cd63261284af1e9bc42ac2c96b48a"
+  version "0.2.3"
+  sha256 "970a0c66b5ab15ebfb76dd21dda302877c30f4a67ca6fe14cbb6199760f38b0f"
 
   url "https://github.com/Cloud-Code-Factory/homebrew-tap/releases/download/v#{version}/code-factory-#{version}.zip"
   name "Code Factory"
