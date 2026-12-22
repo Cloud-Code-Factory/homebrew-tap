@@ -1,7 +1,7 @@
 # License: FSL-1.1-ALv2 (https://github.com/Cloud-Code-Factory/code-factory/blob/main/LICENSE)
 cask "code-factory" do
-  version "0.3.2"
-  sha256 "6d716e8ea2a1a9f93e75ddb340edcd96c52dcc70d7a258e4cf08933375821722"
+  version "0.4.0"
+  sha256 "b2c41d881cc6cc96356bea38a7e59b0c9be969c57ab6366f5ab9c7a23e833071"
 
   url "https://github.com/Cloud-Code-Factory/homebrew-tap/releases/download/v#{version}/code-factory-#{version}.zip"
   name "Code Factory"
