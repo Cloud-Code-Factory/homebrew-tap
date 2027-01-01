@@ -1,11 +1,11 @@
 # License: FSL-1.1-ALv2 (https://github.com/Cloud-Code-Factory/code-factory/blob/main/LICENSE)
 cask "code-factory" do
-  version "0.12.0"
-  sha256 "40580a5e4a80a3399222ef85e43896eb905a80537b981031936eeb72c978de86"
+  version "0.13.0"
+  sha256 "af729c05d9909637ff477c56026457d0aa7d9254fbbe857aaece3accb340ed42"
 
   url "https://github.com/Cloud-Code-Factory/homebrew-tap/releases/download/v#{version}/code-factory-#{version}.zip"
   name "Code Factory"
-  desc "Runs ready GitHub issues in Claude Code sessions, from the menu bar"
+  desc "Your GitHub issues, turned into pull requests, with Claude Code"
   homepage "https://github.com/Cloud-Code-Factory/homebrew-tap"
 
   depends_on formula: "gh"
